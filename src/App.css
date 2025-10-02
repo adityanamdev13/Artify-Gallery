@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;1,100&family=Ubuntu:wght@300&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Ubuntu", sans-serif;
+}
+.color-crimson {
+  color: crimson;
+}
+.logo {
+  font-size: 45px;
+}
+.box-shadow {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.btn-search {
+  background-color: crimson;
+  color: white;
+  font-weight: bold;
+}
+.btn-search:hover {
+  background-color: rgb(159, 16, 45);
+  color: white;
+  font-weight: bold;
+}
+.fontSize {
+  font-size: 18px;
+}
+.gap {
+  gap: 10px;
+}
+.nav-item,
+.nav-link {
+  transition-property: transform;
+}
+.nav-item:hover,
+.nav-link:hover {
+  transition-duration: 1s ease-in;
+  background-color: crimson;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.main-footer {
+  background-color: crimson;
+  padding: 10px;
+  font-size: 20px;
+  color: white;
+  bottom: 0;
+}
+
+.active {
+  background-color: crimson;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+/* About page  */
+.about-us-container {
+  padding: 20px;
+}
+
+.jumbotron {
+  background-color: #f8f9fa;
+  margin-bottom: 30px;
+}
+
+.feature-box {
+  transition-property: transform;
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.feature-box:hover {
+  background-color: crimson;
+  transition-duration: 3s;
+  color: white;
+}
+.icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.footer {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.quote{
+  font-size: 20px;
+}
+
+.quote::after{
+  content:close-quote; 
+  font-size: 25px;
+  color: crimson;
+}
+.quote::before{
+  content:open-quote;
+  font-size: 25px;
+  color: crimson; 
+}
+.oh{
+  overflow:hidden;
+  /* height: 15rem */
+}
+
+
+@media (max-width: 1000px) {
+  
+  .oh{
+    overflow:hidden;
+   height: 100%;
+   margin-bottom: 15px;
+  }
+  .itsok{
+     display: block !important;
+    text-align: center;
+  }
+ 
+}
+
+/* hovring */
+.dindong {
+  position: relative;
+  overflow: hidden;
+}
+
+.hover-effect {
+  transition: transform 0.3s ease;
+}
+
+.hover-effect:hover {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dindong:hover .overlay {
+  opacity: 1;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.onhover{
+  transition: transform 0.3s ease;
+}
+.onhover:hover{
+ cursor: pointer;
+ transform: scale(0.98);
+opacity: 0.85;
+}
+.b-radius{
+ height: 25rem;
+}
